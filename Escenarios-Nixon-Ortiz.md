@@ -20,4 +20,5 @@
 | 018 | Crear post | Debe crear post, titulo corto(string aleatorio generado con faker) y contenido corto (generado con faker) |  aleatorio |
 | 019 | Crear post | Debe crear post, titulo largo (string aleatorio generado con faker) y contenido largo (generado con faker) |  aleatorio |
 | 020 | Crear post | Debe crear post, titulo vacio y contenido largo (generado con faker)| pseudo - aleatorio |
+| 021 | Crear post | Debe crear post, titulo con link(generado por faker) y contenido con link de una imagen (generado con faker) y contenido largo | aleatorio |
 
