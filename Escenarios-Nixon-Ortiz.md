@@ -5,6 +5,8 @@
 | 003 | Iniciar Sesion | No debe inciar sesión, correo valido (generado con faker) y password no valido (string generado con faker) | Pseudo-aleatorio |
 | 004 | Iniciar Sesion | No debe inciar sesión, campos vacios | Pseudo-aleatorio |
 | 005 | Iniciar Sesion | Debe inciar sesión, campos validos | A-priori |
-
-| 006 | Crear administrador | No debe crear admin, campos validos | A-priori |
-| 007 | Crear administrador | No debe crear admin, correo no valido (string generado con faker) y password no valido (string generado con faker) y nombre del sitio (string generado con faker) | Aleatorio |
+| 006 | Crear administrador | Debe crear admin, campos validos | A-priori |
+| 007 | Crear administrador | No debe crear admin, correo no valido (string generado con faker), password no valido (string generado con faker) y nombre del sitio (string generado con faker) | Aleatorio |
+| 008 | Crear administrador | No debe crear admin, correo vacio, password no valido (string generado con faker) y nombre del sitio (string generado con faker) | Aleatorio |
+| 009 | Crear administrador | No debe crear admin, correo no valido (string generado con faker), password vacio y nombre del sitio (string generado con faker) | Aleatorio |
+| 010 | Crear administrador | No debe crear admin, correo no valido (string generado con faker) y password no valido (string generado con faker) y nombre del sitio vacio | Aleatorio |
