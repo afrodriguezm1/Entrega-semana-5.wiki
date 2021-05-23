@@ -10,3 +10,11 @@
 | 008 | Crear administrador | No debe crear admin, correo vacio, password no valido (string generado con faker) y nombre del sitio (string generado con faker) | Aleatorio |
 | 009 | Crear administrador | No debe crear admin, correo no valido (string generado con faker), password vacio y nombre del sitio (string generado con faker) | Aleatorio |
 | 010 | Crear administrador | No debe crear admin, correo no valido (string generado con faker) y password no valido (string generado con faker) y nombre del sitio vacio | Aleatorio |
+| 011 | Crear staff | No debe crear staff, campos vacios | A-priori |
+| 012 | Crear staff | No debe crear staff, correo no valido (string generado con faker) y rol valido | A-priori |
+| 013 | Crear staff | No debe crear staff, correo no valido (string generado con faker) y rol valido no (string generado con faker) | aleatorio |
+| 014 | Crear staff | No debe crear staff, correo valido (correo generado con faker) y rol valido no (string generado con faker) | pseudo - aleatorio |
+| 015 | Crear staff | No debe crear staff, correo valido (correo generado con faker) y rol valido no (string generado con faker) | A-priori|
+| 016 | Crear staff | No debe crear staff, correo valido (correo ya registrado) y rol valido | A-priori |
+| 017 | Crear staff | Debe crear staff, correo valido (correo generado con faker) y rol valido | pseudo - aleatorio |
+
