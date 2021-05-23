@@ -1,6 +1,6 @@
 |Id prueba | Funcionalidad | Descripción | Generación |
 |----|---|---|---|
-| 001 | Iniciar Sesion | No debe inciar sesión, campos vacios | Pseudo-aleatorio |
+| 001 | Iniciar Sesion | No debe inciar sesión, campos vacios | a-priori |
 | 002 | Iniciar Sesion | No debe inciar sesión, correo no valido (correo generado con faker) y password no valido (string generado con faker) | Pseudo-aleatorio |
 | 003 | Iniciar Sesion | No debe inciar sesión, correo valido y password no valido (string de 2 caracteres generado con faker) | Pseudo-aleatorio |
 | 004 | Iniciar Sesion | No debe inciar sesión, correo valido y password vacio | Pseudo-aleatorio |
@@ -17,4 +17,7 @@
 | 015 | Crear staff | No debe crear staff, correo valido (correo generado con faker) y rol valido |  pseudo - aleatorio |
 | 016 | Crear staff | No debe crear staff, correo valido (correo ya registrado) y rol valido | A-priori |
 | 017 | Crear staff | Debe crear staff, correo valido (correo generado con faker) y rol valido | pseudo - aleatorio |
+| 018 | Crear post | Debe crear post, titulo corto(string aleatorio generado con faker) y contenido corto (generado con faker) |  aleatorio |
+| 019 | Crear post | Debe crear post, titulo largo (string aleatorio generado con faker) y contenido largo (generado con faker) |  aleatorio |
+| 020 | Crear post | Debe crear post, titulo vacio y contenido largo (generado con faker)| pseudo - aleatorio |
 
