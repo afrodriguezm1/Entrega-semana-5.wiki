@@ -18,7 +18,7 @@
 | 016 | Crear staff | No debe crear staff, correo valido (correo ya registrado) y rol valido | A-priori |
 | 017 | Crear staff | Debe crear staff, correo valido (correo generado con faker) y rol valido | pseudo - aleatorio |
 | 018 | Crear post | Debe crear post, titulo corto(string aleatorio generado con faker) y contenido corto (generado con faker) |  aleatorio |
-| 019 | Crear post | Debe crear post, titulo largo (string aleatorio generado con faker) y contenido largo (generado con faker) |  aleatorio |
+| 019 | Crear post | No Debe crear post, titulo largo (string aleatorio generado con faker) que supera los 255 caracteres de longitud y contenido largo (generado con faker) |  aleatorio |
 | 020 | Crear post | Debe crear post, titulo vacio y contenido largo (generado con faker)| pseudo - aleatorio |
-| 021 | Crear post | Debe crear post, titulo con link(generado por faker) y contenido con link de una imagen (generado con faker) y contenido largo | aleatorio |
+| 021 | Crear post |  Debe crear post, titulo con link(generado por faker) y contenido con link de una imagen (generado con faker) y contenido largo | aleatorio |
 
